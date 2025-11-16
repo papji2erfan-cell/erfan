@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سایت آزمایشی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>سایت آزمایشی</h1>
+    <nav>
+        <a href="#">خانه</a>
+        <a href="#">خدمات</a>
+        <a href="#">تماس</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>طراحی سایت حرفه‌ای</h2>
+    <p>این یک نمونه آزمایشی برای شروع کار طراحی سایت شماست.</p>
+    <a href="#" class="btn">شروع کنید</a>
+</div>
+
+<div class="section">
+    <h2>خدمات ما</h2>
+    <div class="cards">
+        <div class="card">طراحی مدرن و ریسپانسیو</div>
+        <div class="card">کدنویسی تمیز و حرفه‌ای</div>
+        <div class="card">پشتیبانی و توسعه</div>
+    </div>
+</div>
+
+</body>
+</html>
